@@ -44,8 +44,8 @@ A FastAPI application providing a RESTful API for todo list management with CRUD
   - Returns: Single todo object or 404 if not found
   
 - **PUT /todos/{todo_id}** - Update a todo
-  - Request body: `{"title": "string", "description": "string"}` (both optional)
-  - Returns: Updated todo object or 404 if not found
+  - Request body: `{"title": "string", "description": "string"}` (both optional, but at least one required)
+  - Returns: Updated todo object, 404 if not found, or 400 if no fields provided
   
 - **DELETE /todos/{todo_id}** - Delete a todo
   - Returns: 204 No Content on success, 404 if not found
